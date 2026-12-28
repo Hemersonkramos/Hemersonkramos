@@ -1,32 +1,25 @@
 <img src="banner.png" alt="Hemerson Ramos, sistemas para gestão de processos" width="100%">
 
-Desenvolvo sistemas web para gestão de processos, do banco de dados à tela. Concluo Ciência da Computação em junho de 2027.
+<p align="center">
+  <a href="https://linkedin.com/in/hemerson-ramos-577269215"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://instagram.com/hemersonkawann"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://linkedin.com/in/hemerson-ramos-577269215)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/hemersonkawann)
+## Trajetória profissional
 
-## Ferramentas que uso
+Sou técnico em Eletrotécnica e vim da área de obras. Os problemas que vi na gestão das equipes viraram o tema do meu TCC em Ciência da Computação, curso que termino em junho de 2027.
 
-**Telas**
+Hoje sou técnico de obras e projetos e desenvolvo sistemas internos para controle de prazos, etapas e indicadores. Cuido do banco de dados, da API e das telas.
 
-<img src="https://skillicons.dev/icons?i=react,ts,js,html,css" alt="React, TypeScript, JavaScript, HTML e CSS">
+Tenho interesse em desenvolvimento de sistemas, dados e melhoria de processos, em qualquer setor.
 
-**APIs e automação**
+## Ferramentas
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,python" alt="Node.js, Express e Python">
+<img src="ferramentas.png" alt="React, TypeScript, JavaScript, HTML, CSS, Node.js, Express, Python, SQL, PostgreSQL, MySQL, Snowflake, Power BI, Excel, Oracle Cloud, Docker, Git e GitHub" width="100%">
 
-**Dados**
+## GitHub
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL e MySQL">
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge) ![SQL](https://img.shields.io/badge/SQL-4B3069?style=for-the-badge) ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
-
-**Nuvem e versionamento**
-
-<img src="https://skillicons.dev/icons?i=git,github,docker" alt="Git, GitHub e Docker">
-
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-C74634?style=for-the-badge)
-
-## Resumo do GitHub
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hemersonkramos&theme=radical" alt="Estatísticas do GitHub"> <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Hemersonkramos&theme=radical" alt="Linguagens mais usadas">
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hemersonkramos&theme=radical" alt="Estatísticas do GitHub" width="49%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Hemersonkramos&theme=radical" alt="Linguagens mais usadas" width="49%">
+</p>
