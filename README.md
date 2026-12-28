@@ -19,8 +19,14 @@ Desenvolvo sistemas web para gestão de processos, do banco de dados à tela. Co
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL e MySQL">
 
-SQL, Snowflake, Power BI e Excel
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge) ![SQL](https://img.shields.io/badge/SQL-4B3069?style=for-the-badge) ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
 
-**Versionamento e publicação**
+**Nuvem e versionamento**
 
 <img src="https://skillicons.dev/icons?i=git,github,docker" alt="Git, GitHub e Docker">
+
+![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-C74634?style=for-the-badge)
+
+## Resumo do GitHub
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hemersonkramos&theme=radical" alt="Estatísticas do GitHub"> <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Hemersonkramos&theme=radical" alt="Linguagens mais usadas">
