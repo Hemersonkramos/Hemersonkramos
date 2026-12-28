@@ -1,5 +1,5 @@
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="cartoes/topo-dark.svg"><img src="cartoes/topo-light.svg" width="100%" alt="Hemerson Ramos, sistemas para gestão de processos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="cartoes/cabecalho-dark.svg"><img src="cartoes/cabecalho-light.svg" width="100%" alt="Hemerson Ramos, sistemas para gestão de processos"></picture>
 </p>
 
 <p align="center">
